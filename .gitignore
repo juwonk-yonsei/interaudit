@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.venv/
+.env
+.env.*
+
+# Private manuscript, editorial files and local document builds
+/submission/
+/reports/manuscript_*
+/reports/cover_letter*
+/reports/*review*
+/scripts/n38_build_submission.py
+*.zip
+*.docx
+/figures/*.png
+
+# Raw & third-party pharmacogenomic inputs (download via data/external/SOURCES.txt)
+data/raw/
+data/processed/
+data/external/*
+!data/external/SOURCES.txt
+
+# Locally built binary harmonized store & intermediate R bridge shards
+*.npz
+*.parquet
+results/n31/
+results/n32/named_r/*_X.csv
+results/n32/named_r/*_y.csv
+results/n32/named_r/*_codes.npy
+results/n32/named_r/r_shard_*.csv
+results/n32/named_r/shard_*/
+# n34 records the local directories used during a rebuild.
+results/n34/wo_n01_modules.csv
+logs/

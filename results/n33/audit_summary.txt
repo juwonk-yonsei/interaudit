@@ -1,0 +1,207 @@
+=== WO-N06 PROTOCOL v2 MULTI-COHORT AUDIT SUMMARY (444 evaluations, HC4 primary) ===
+
+[4-SCREEN CELL-LINE OVERLAP (Cross-Screen Replication, Shared DepMap/CMP Genomics)]
+screen_a screen_b  n_a  n_b  n_shared  jaccard  pct_of_a
+   GDSC1    GDSC2  969  968       960   0.9826      99.1
+   GDSC1    PRISM  969  721       485   0.4025      50.1
+   GDSC2    PRISM  968  721       486   0.4040      50.2
+    CTRP    GDSC1  870  969       576   0.4561      66.2
+    CTRP    GDSC2  870  968       576   0.4564      66.2
+    CTRP    PRISM  870  721       630   0.6556      72.4
+
+[ALL_PRIMARY_AUC_PAN] n_total=200 | testable_ok=115 | SURVIVED_HC4=24 (drop3=23)
+  tiers:           {'full_powered': 93, 'driver_depleted': 55, 'untestable_sparse': 30, 'low_n11_hc4_only': 22}
+  naive_collapse:  {'L0_not_sig': 107, 'untestable_sparse': 30, 'SURVIVED': 23, 'L1_lineage': 18, 'L4_het_hc4': 12, 'L2_driver_depleted': 5, 'L2_confounders_driver': 3, 'SURVIVED_AFTER_L0_MISS': 1, 'L3_nonlinear_mains': 1}
+  faithful_coll.:  {'L0_not_sig': 92, 'untestable_sparse': 54, 'SURVIVED': 23, 'L1_lineage': 13, 'L4_het_hc4': 13, 'L2_confounders_driver': 2, 'L2_driver_depleted': 1, 'SURVIVED_AFTER_L0_MISS': 1, 'L3_nonlinear_mains': 1}
+
+[INTERACTION_CLAIMS_AUC_PAN] n_total=154 | testable_ok=93 | SURVIVED_HC4=20 (drop3=19)
+  tiers:           {'full_powered': 71, 'driver_depleted': 37, 'untestable_sparse': 24, 'low_n11_hc4_only': 22}
+  naive_collapse:  {'L0_not_sig': 82, 'untestable_sparse': 24, 'SURVIVED': 19, 'L1_lineage': 11, 'L4_het_hc4': 10, 'L2_driver_depleted': 4, 'L2_confounders_driver': 3, 'SURVIVED_AFTER_L0_MISS': 1}
+  faithful_coll.:  {'L0_not_sig': 79, 'untestable_sparse': 30, 'SURVIVED': 19, 'L1_lineage': 11, 'L4_het_hc4': 11, 'L2_confounders_driver': 2, 'L2_driver_depleted': 1, 'SURVIVED_AFTER_L0_MISS': 1}
+
+[PREDICTIVE_RULES_AUC_PAN] n_total=46 | testable_ok=22 | SURVIVED_HC4=4 (drop3=4)
+  tiers:           {'full_powered': 22, 'driver_depleted': 18, 'untestable_sparse': 6}
+  naive_collapse:  {'L0_not_sig': 25, 'L1_lineage': 7, 'untestable_sparse': 6, 'SURVIVED': 4, 'L4_het_hc4': 2, 'L2_driver_depleted': 1, 'L3_nonlinear_mains': 1}
+  faithful_coll.:  {'untestable_sparse': 24, 'L0_not_sig': 13, 'SURVIVED': 4, 'L1_lineage': 2, 'L4_het_hc4': 2, 'L3_nonlinear_mains': 1}
+
+[EXACT_OR_SYNONYM_AUC_PAN] n_total=171 | testable_ok=94 | SURVIVED_HC4=21 (drop3=20)
+  tiers:           {'full_powered': 72, 'driver_depleted': 50, 'untestable_sparse': 27, 'low_n11_hc4_only': 22}
+  naive_collapse:  {'L0_not_sig': 85, 'untestable_sparse': 27, 'SURVIVED': 21, 'L1_lineage': 18, 'L4_het_hc4': 12, 'L2_driver_depleted': 5, 'L2_confounders_driver': 2, 'L3_nonlinear_mains': 1}
+  faithful_coll.:  {'L0_not_sig': 73, 'untestable_sparse': 48, 'SURVIVED': 21, 'L1_lineage': 13, 'L4_het_hc4': 13, 'L2_driver_depleted': 1, 'L2_confounders_driver': 1, 'L3_nonlinear_mains': 1}
+
+[CLASS_PROXY_AUC_PAN] n_total=29 | testable_ok=21 | SURVIVED_HC4=3 (drop3=3)
+  tiers:           {'full_powered': 21, 'driver_depleted': 5, 'untestable_sparse': 3}
+  naive_collapse:  {'L0_not_sig': 22, 'untestable_sparse': 3, 'SURVIVED': 2, 'L2_confounders_driver': 1, 'SURVIVED_AFTER_L0_MISS': 1}
+  faithful_coll.:  {'L0_not_sig': 19, 'untestable_sparse': 6, 'SURVIVED': 2, 'L2_confounders_driver': 1, 'SURVIVED_AFTER_L0_MISS': 1}
+
+[DISCOVERY_AUC_PAN] n_total=35 | testable_ok=15 | SURVIVED_HC4=5 (drop3=4)
+  tiers:           {'driver_depleted': 14, 'full_powered': 10, 'untestable_sparse': 6, 'low_n11_hc4_only': 5}
+  naive_collapse:  {'L0_not_sig': 19, 'untestable_sparse': 6, 'SURVIVED': 5, 'L1_lineage': 3, 'L4_het_hc4': 1, 'L2_driver_depleted': 1}
+  faithful_coll.:  {'L0_not_sig': 16, 'untestable_sparse': 12, 'SURVIVED': 5, 'L4_het_hc4': 1, 'L1_lineage': 1}
+
+[EXTERNAL_AUC_PAN] n_total=165 | testable_ok=100 | SURVIVED_HC4=19 (drop3=19)
+  tiers:           {'full_powered': 83, 'driver_depleted': 41, 'untestable_sparse': 24, 'low_n11_hc4_only': 17}
+  naive_collapse:  {'L0_not_sig': 88, 'untestable_sparse': 24, 'SURVIVED': 18, 'L1_lineage': 15, 'L4_het_hc4': 11, 'L2_driver_depleted': 4, 'L2_confounders_driver': 3, 'SURVIVED_AFTER_L0_MISS': 1, 'L3_nonlinear_mains': 1}
+  faithful_coll.:  {'L0_not_sig': 76, 'untestable_sparse': 42, 'SURVIVED': 18, 'L1_lineage': 12, 'L4_het_hc4': 12, 'L2_confounders_driver': 2, 'L2_driver_depleted': 1, 'SURVIVED_AFTER_L0_MISS': 1, 'L3_nonlinear_mains': 1}
+
+[LINEAGE_RESTRICTED_AUC] n_total=58 | testable_ok=30 | SURVIVED_HC4=8 (drop3=8)
+  tiers:           {'untestable_sparse': 28, 'full_powered': 26, 'low_n11_hc4_only': 4}
+  naive_collapse:  {'untestable_sparse': 28, 'L0_not_sig': 16, 'SURVIVED': 8, 'L2_confounders_driver': 3, 'untestable_raw_L0': 1, 'L3_nonlinear_mains': 1, 'L1_lineage': 1}
+  faithful_coll.:  {'untestable_sparse': 28, 'L0_not_sig': 18, 'SURVIVED': 8, 'L2_confounders_driver': 2, 'L3_nonlinear_mains': 1, 'L1_lineage': 1}
+
+[GDSC1_LN_IC50_PAN] n_total=49 | testable_ok=27 | SURVIVED_HC4=5 (drop3=5)
+  tiers:           {'full_powered': 22, 'driver_depleted': 15, 'untestable_sparse': 7, 'low_n11_hc4_only': 5}
+  naive_collapse:  {'L0_not_sig': 30, 'untestable_sparse': 7, 'SURVIVED': 5, 'L1_lineage': 4, 'L4_het_hc4': 2, 'L2_driver_depleted': 1}
+  faithful_coll.:  {'L0_not_sig': 24, 'untestable_sparse': 14, 'SURVIVED': 5, 'L4_het_hc4': 3, 'L1_lineage': 3}
+
+[GDSC2_LN_IC50_PAN] n_total=50 | testable_ok=29 | SURVIVED_HC4=6 (drop3=5)
+  tiers:           {'full_powered': 23, 'driver_depleted': 15, 'untestable_sparse': 6, 'low_n11_hc4_only': 6}
+  naive_collapse:  {'L0_not_sig': 27, 'untestable_sparse': 6, 'L1_lineage': 5, 'SURVIVED': 4, 'L4_het_hc4': 3, 'L2_driver_depleted': 2, 'SURVIVED_AFTER_L0_MISS': 2, 'L3_nonlinear_mains': 1}
+  faithful_coll.:  {'L0_not_sig': 22, 'untestable_sparse': 13, 'L1_lineage': 5, 'SURVIVED': 5, 'L4_het_hc4': 3, 'SURVIVED_AFTER_L0_MISS': 1, 'L3_nonlinear_mains': 1}
+
+[LEVERAGE CHECK AFTER min_lineage_n=5] testable primary AUC rows=145 | median max_lev=0.232 | rows with max_lev >= 0.999: 0
+
+--- SURVIVED PRIMARY HC4 ON PRIMARY AUC (32 rows across 12 unique claims) ---
+claim_id       claim_class            scope cohort      role         drug drug_match_type feasibility_tier   n  n11  L4_t_hc4     L4_p_hc4  q_audit_pan  L4_p_wb_hc3  L4_p_hc2_bm  L4_p_drop3_hc4  L3b_p_hc4  L3_znbr3_p_hc4  L4_int_p_hc4  delta_r2_inter   mde_80                                             flags
+     C10 interaction_claim       Skin|Bowel  GDSC1 discovery   DABRAFENIB           exact     full_powered  89 13.0  2.538592 1.312090e-02          NaN       0.0157 1.284320e-02    4.569752e-03   0.032319             NaN  4.734830e-02        0.056043 1.754655                                 M4_het_ratio_3.24
+     C10 interaction_claim       Skin|Bowel  PRISM  external   DABRAFENIB           exact     full_powered  79 17.0  2.340417 2.224833e-02          NaN       0.0234 2.172064e-02    4.042882e-03   0.446279             NaN  1.397438e-01        0.046713 1.490542     M4_het_ratio_1.80;L3b_p_gt_05;scale_dependent
+     C10 interaction_claim              pan   CTRP  external   DABRAFENIB           exact     full_powered 416 13.0  2.507973 1.255318e-02 6.874358e-02       0.0137 1.121294e-02    2.125094e-02   0.368349             NaN  3.666492e-02        0.059432 1.850795                     M4_het_ratio_4.89;L3b_p_gt_05
+     C10 interaction_claim              pan  GDSC1 discovery   DABRAFENIB           exact     full_powered 858 31.0  2.452851 1.437915e-02 7.516373e-02       0.0144 1.385327e-02    5.405784e-03   0.047077             NaN  4.432351e-01        0.028230 1.478851                 M4_het_ratio_7.56;scale_dependent
+     C10 interaction_claim              pan  GDSC2  external   DABRAFENIB           exact     full_powered 953 36.0  2.020049 4.366806e-02 2.008731e-01       0.0474 4.280171e-02    8.406649e-03   0.189192             NaN  2.302218e-01        0.027681 1.367060     M4_het_ratio_7.45;L3b_p_gt_05;scale_dependent
+     C10 interaction_claim              pan  PRISM  external   DABRAFENIB           exact     full_powered 692 30.0  3.614876 3.233809e-04 4.648601e-03       0.0008 4.135558e-04    2.128089e-05   0.030022             NaN  3.484309e-03        0.057841 1.090817                                 M4_het_ratio_3.33
+     C11 interaction_claim       Skin|Bowel   CTRP  external     PLX-4720           exact     full_powered  89 18.0  2.222369 2.919341e-02          NaN       0.0261 3.136951e-02    3.904688e-03   0.153254             NaN  5.092785e-02        0.044115 1.348474                       L3b_p_gt_05;scale_dependent
+     C11 interaction_claim              pan   CTRP  external     PLX-4720           exact     full_powered 803 33.0  2.702293 7.038127e-03 5.781318e-02       0.0082 7.146646e-03    9.172910e-03   0.083020             NaN  1.554569e-02        0.017558 0.810628                     M4_het_ratio_1.61;L3b_p_gt_05
+     C17 interaction_claim              pan   CTRP  external     PLX-4720           exact low_n11_hc4_only 803  7.0  3.812945 1.483006e-04 2.842427e-03       0.0012 1.561034e-03    2.026289e-04        NaN             NaN  5.740392e-03        0.016826 1.238557                                         low_n11_7
+     C17 interaction_claim              pan  GDSC1 discovery     PLX-4720           exact low_n11_hc4_only 939  8.0  3.716047 2.147662e-04 3.528302e-03       0.0045 8.032372e-04    1.243688e-07        NaN             NaN  5.456427e-02        0.055849 1.647928       low_n11_8;M4_het_ratio_2.41;scale_dependent
+     C17 interaction_claim              pan  GDSC2  external     PLX-4720           exact low_n11_hc4_only 960  8.0  5.934835 4.152260e-09 2.387549e-07       0.0004 2.418836e-05    3.267621e-11        NaN             NaN  5.839177e-03        0.059342 1.150573                                         low_n11_8
+     C17 interaction_claim              pan  PRISM  external     PLX 4720           exact low_n11_hc4_only 471  5.0  3.231877 1.321770e-03 1.266697e-02       0.0019 2.846891e-03    3.673184e-02        NaN             NaN  2.538088e-02        0.019870 1.525485                                         low_n11_5
+     C18 interaction_claim              pan   CTRP  external     AFATINIB           exact low_n11_hc4_only 729  7.0 -4.119432 4.254948e-05 9.786380e-04       0.0002 3.182715e-04    2.048268e-09        NaN             NaN  4.686492e-06        0.066967 1.968918                       low_n11_7;M4_het_ratio_3.04
+     C18 interaction_claim              pan  GDSC1 discovery     AFATINIB           exact low_n11_hc4_only 941  7.0 -2.524176 1.176646e-02 6.765717e-02       0.0128 7.467007e-03    7.585998e-02        NaN             NaN  4.459595e-04        0.063026 3.194936 low_n11_7;M4_het_ratio_8.70;outlier_fragile_drop3
+     C18 interaction_claim              pan  GDSC2  external     AFATINIB           exact low_n11_hc4_only 965  7.0 -3.362683 8.033089e-04 9.238053e-03       0.0010 1.096885e-03    6.319013e-06        NaN             NaN  5.933729e-07        0.049915 2.084413                       low_n11_7;M4_het_ratio_3.51
+     C34 interaction_claim              pan   CTRP discovery    NERATINIB           exact low_n11_hc4_only 824  7.0 -3.509239 4.747889e-04 6.066747e-03       0.0017 1.111642e-03    2.009695e-17        NaN             NaN  1.354448e-04        0.027529 1.489917                       low_n11_7;M4_het_ratio_1.59
+     C37 interaction_claim             Lung  GDSC2  external TANESPIMYCIN           exact     full_powered 166 14.0 -2.147541 3.327500e-02          NaN       0.0337 2.922920e-02    4.414767e-02        NaN             NaN  1.326124e-02        0.034716 1.294763                                                  
+     C37 interaction_claim              pan   CTRP  external TANESPIMYCIN           exact     full_powered 822 17.0 -3.251143 1.198268e-03 1.252735e-02       0.0015 1.828390e-03    5.035256e-04   0.016156             NaN  9.678820e-04        0.010619 0.911439                                                  
+     C37 interaction_claim              pan  GDSC1 discovery TANESPIMYCIN           exact     full_powered 929 17.0 -2.577193 1.011969e-02 6.465359e-02       0.0103 9.252563e-03    3.320905e-03   0.080182             NaN  8.107002e-03        0.012560 1.165709                     M4_het_ratio_2.20;L3b_p_gt_05
+     C37 interaction_claim              pan  GDSC2  external TANESPIMYCIN           exact     full_powered 948 18.0 -2.616623 9.027019e-03 6.465359e-02       0.0088 7.786225e-03    9.190016e-03   0.059362             NaN  6.462941e-03        0.011225 0.994707                     M4_het_ratio_1.50;L3b_p_gt_05
+     C39 interaction_claim              pan  GDSC2  external   PICTILISIB     class_proxy     full_powered 966 38.0  2.202140 2.789969e-02 1.336860e-01       0.0234 2.758322e-02    1.792984e-02   0.102098             NaN  2.639448e-02        0.004405 0.566563                                       L3b_p_gt_05
+     C43 interaction_claim              pan  GDSC1  external     PLX-4720           exact     full_powered 698  NaN  2.595797 9.645837e-03 6.465359e-02       0.0031 9.771963e-03    3.975401e-03   0.206283    6.477273e-03  3.962507e-01        0.033742 0.108240    M4_het_ratio_15.73;L3b_p_gt_05;scale_dependent
+     C44 interaction_claim       Skin|Bowel   CTRP  external     PLX-4032           exact     full_powered  85  NaN  2.246822 2.776185e-02          NaN       0.0173 1.996053e-02    1.287156e-03   0.293852    6.199525e-02  7.034136e-02        0.041435 0.319412                       L3b_p_gt_05;scale_dependent
+     C44 interaction_claim       Skin|Bowel  GDSC1  external     PLX-4720     class_proxy     full_powered  79  NaN  3.458351 9.564251e-04          NaN       0.0009 1.361198e-03    4.888794e-05   0.030774    3.810345e-03  5.224345e-02        0.080935 0.330326                 M4_het_ratio_9.71;scale_dependent
+     C44 interaction_claim       Skin|Bowel  GDSC2  external     PLX-4720     class_proxy     full_powered  81  NaN  2.656952 9.817572e-03          NaN       0.0064 1.359749e-02    1.412179e-03   0.082153    1.378886e-02  7.795792e-02        0.057779 0.325828    M4_het_ratio_12.49;L3b_p_gt_05;scale_dependent
+     C44 interaction_claim              pan  GDSC1  external     PLX-4720     class_proxy     full_powered 698  NaN  2.613478 9.165629e-03 6.465359e-02       0.0074 7.563083e-03    4.493048e-03   0.077464    4.398135e-03  1.246233e-01        0.053908 0.108240    M4_het_ratio_15.90;L3b_p_gt_05;scale_dependent
+     C44 interaction_claim              pan  GDSC2  external     PLX-4720     class_proxy     full_powered 719  NaN  2.390340 1.710200e-02 8.550999e-02       0.0171 1.576759e-02    3.128748e-02   0.119290    7.140787e-03  1.798817e-01        0.032944 0.106583     M4_het_ratio_7.39;L3b_p_gt_05;scale_dependent
+     C45   predictive_rule              pan  GDSC1  external     PLX-4720           exact     full_powered 698  NaN  2.762837 5.889285e-03 5.209752e-02       0.0059 5.225229e-03    9.569611e-03        NaN    6.056079e-03  1.329013e-02        0.030287 0.108402                                                  
+    C46a   predictive_rule Lymphoid|Myeloid  GDSC2  external   VENETOCLAX           exact     full_powered 116  NaN  3.791242 2.540711e-04          NaN       0.0003 4.558578e-04    7.264662e-07        NaN    1.862780e-04  5.983895e-03        0.060660 0.269669                                 M1_nonlinear_drop
+    C46a   predictive_rule              pan   CTRP  external      ABT-199         synonym     full_powered 507  NaN  4.857837 1.618242e-06 4.652445e-05       0.0001 5.873152e-06    1.260372e-12        NaN    9.284419e-06  1.130365e-03        0.074952 0.128285                                                  
+    C46a   predictive_rule              pan  GDSC2  external   VENETOCLAX           exact     full_powered 715  NaN  9.441862 5.752801e-20 6.615721e-18       0.0001 8.856410e-13    8.057393e-21        NaN    5.091816e-19  1.027412e-09        0.149152 0.107049                                                  
+    C46b   predictive_rule              pan  GDSC2  external   VENETOCLAX           exact     full_powered 715  NaN  5.214053 2.455431e-07 9.412485e-06       0.0001 9.064714e-06    9.703173e-06        NaN    2.693902e-06  2.048255e-05        0.055583 0.107049                                                  
+
+--- PER-CLAIM MULTI-COHORT SUMMARY (PAN-CANCER PRIMARY AUC) ---
+claim_id             class         logic  n_coh  n_ok  n_surv  n_surv_exact  n_surv_drop3       disc_coll_f           surv_cohorts         ext_surv  max_dR2
+     C01   predictive_rule            OR      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C02 interaction_claim           AND      4     4       0             0             0        L0_not_sig                      -                -   0.0035
+     C03 interaction_claim           AND      4     4       0             0             0        L0_not_sig                      -                -   0.0028
+     C05   predictive_rule            OR      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C06   predictive_rule            OR      4     4       0             0             0        L0_not_sig                      -                -   0.0014
+     C07   predictive_rule            OR      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C08   predictive_rule            OR      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C09 interaction_claim           AND      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C10 interaction_claim       product      4     4       4             4             4          SURVIVED CTRP,GDSC1,GDSC2,PRISM CTRP,GDSC2,PRISM   0.0594
+     C11 interaction_claim       product      4     4       1             1             1        L4_het_hc4                   CTRP             CTRP   0.0176
+     C12 interaction_claim       product      4     0       0             0             0        L0_not_sig                      -                -      NaN
+     C13 interaction_claim       product      3     0       0             0             0        L0_not_sig                      -                -      NaN
+     C14 interaction_claim       product      4     0       0             0             0        L0_not_sig                      -                -      NaN
+     C15 interaction_claim           AND      4     4       0             0             0        L0_not_sig                      -                -   0.0065
+     C16 interaction_claim           AND      4     0       0             0             0        L0_not_sig                      -                -      NaN
+     C17 interaction_claim mut_x_lineage      4     4       4             4             4          SURVIVED CTRP,GDSC1,GDSC2,PRISM CTRP,GDSC2,PRISM   0.0593
+     C18 interaction_claim mut_x_lineage      4     4       3             3             2          SURVIVED       CTRP,GDSC1,GDSC2       CTRP,GDSC2   0.0670
+     C19 interaction_claim           AND      4     0       0             0             0        L1_lineage                      -                -      NaN
+     C20 interaction_claim           AND      4     0       0             0             0        L0_not_sig                      -                -      NaN
+     C21 interaction_claim           AND      4     3       0             0             0        L0_not_sig                      -                -   0.0004
+     C22 interaction_claim           AND      4     0       0             0             0        L0_not_sig                      -                -      NaN
+     C23 interaction_claim           AND      4     0       0             0             0        L0_not_sig                      -                -      NaN
+     C25 interaction_claim           AND      4     4       0             0             0               N/A                      -                -   0.0033
+     C26 interaction_claim           AND      4     4       0             0             0               N/A                      -                -   0.0073
+     C27   predictive_rule            OR      4     4       0             0             0               N/A                      -                -   0.0038
+     C28 interaction_claim           AND      4     4       0             0             0               N/A                      -                -   0.0016
+     C29   predictive_rule            OR      4     0       0             0             0               N/A                      -                -      NaN
+     C30   predictive_rule            OR      4     4       0             0             0               N/A                      -                -   0.0324
+     C31   predictive_rule            OR      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C32 interaction_claim           AND      4     4       0             0             0        L0_not_sig                      -                -   0.0026
+     C33 interaction_claim           AND      4     4       0             0             0        L0_not_sig                      -                -   0.0071
+     C34 interaction_claim mut_x_lineage      2     2       1             1             1          SURVIVED                   CTRP                -   0.0275
+     C35 interaction_claim mut_x_lineage      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C36 interaction_claim       product      4     4       0             0             0               N/A                      -                -   0.0140
+     C37 interaction_claim           AND      4     4       3             3             3          SURVIVED       CTRP,GDSC1,GDSC2       CTRP,GDSC2   0.0126
+     C38 interaction_claim           AND      4     4       0             0             0               N/A                      -                -   0.0050
+     C39 interaction_claim           AND      4     4       1             0             1               N/A                  GDSC2            GDSC2   0.0044
+     C40 interaction_claim           AND      4     4       0             0             0               N/A                      -                -   0.0011
+     C41 interaction_claim           AND      4     3       0             0             0               N/A                      -                -   0.0089
+     C42 interaction_claim           AND      4     4       0             0             0               N/A                      -                -   0.0094
+     C43 interaction_claim           AND      4     4       1             1             1               N/A                  GDSC1            GDSC1   0.0337
+     C44 interaction_claim           AND      4     4       2             0             2               N/A            GDSC1,GDSC2      GDSC1,GDSC2   0.0539
+     C45   predictive_rule         ratio      4     4       1             1             1               N/A                  GDSC1            GDSC1   0.0303
+    C46a   predictive_rule         ratio      3     3       2             2             2               N/A             CTRP,GDSC2       CTRP,GDSC2   0.1492
+    C46b   predictive_rule         ratio      3     3       1             1             1               N/A                  GDSC2            GDSC2   0.0556
+     C47 interaction_claim           AND      2     2       0             0             0        L0_not_sig                      -                -   0.0165
+     C48 interaction_claim       product      3     3       0             0             0        L0_not_sig                      -                -   0.0071
+     C49 interaction_claim           AND      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C50 interaction_claim           AND      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C51 interaction_claim           AND      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C52 interaction_claim           AND      4     0       0             0             0 untestable_sparse                      -                -      NaN
+     C53 interaction_claim           AND      4     0       0             0             0 untestable_sparse                      -                -      NaN
+
+--- SENSITIVITY A: DRIVER-TESTABLE BUT RAW-UNTESTABLE ROWS (1 primary AUC rows) ---
+claim_id cohort scope  n  nA_raw   nA  L4_t_hc4  L4_p_hc4  survived_L4     collapse_step collapse_step_faithful
+     C43   CTRP  Skin 45    36.0 35.0  0.102407  0.919035        False untestable_raw_L0             L0_not_sig
+
+--- SENSITIVITY B: PURE-UNION DRIVER (NO GENE-LEVEL cmp_drv_total==0 BLOCK) ---
+Pan-AUC newly testable=9 (from driver_depleted=8, from untestable_sparse=1) | newly survived HC4=0
+claim_id cohort scope                     drug    primary_status pure_union_status   n    nA    nB  n11  L4_t_hc4  L4_p_hc4  survived_L4     collapse_step collapse_step_faithful
+     C16  GDSC1   pan               CYTARABINE   driver_depleted   driver_depleted 922 119.0  12.0  1.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C16  GDSC2   pan               CYTARABINE   driver_depleted   driver_depleted 742 107.0  11.0  2.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C16   CTRP   pan CYTARABINE HYDROCHLORIDE   driver_depleted   driver_depleted 812 135.0  21.0  4.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C16  PRISM   pan               CYTARABINE   driver_depleted   driver_depleted 403  82.0  13.0  3.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C19  GDSC1   pan               DABRAFENIB   driver_depleted                ok 858  67.0 125.0 17.0 -1.500771  0.133798        False        L1_lineage             L1_lineage
+     C19  GDSC2   pan               DABRAFENIB   driver_depleted                ok 953  76.0 141.0 21.0 -1.302106  0.193206        False        L1_lineage             L1_lineage
+     C19   CTRP   pan               DABRAFENIB untestable_sparse                ok 416  35.0  55.0  9.0  2.201101  0.028322        False untestable_raw_L0      untestable_sparse
+     C19  PRISM   pan               DABRAFENIB   driver_depleted                ok 692  61.0 117.0 19.0  1.285715  0.198993        False        L1_lineage             L1_lineage
+     C20  GDSC1   pan              REFAMETINIB   driver_depleted                ok 937  76.0  27.0  5.0 -0.206433  0.836499        False        L0_not_sig             L0_not_sig
+     C20  GDSC2   pan              REFAMETINIB   driver_depleted                ok 946  77.0  25.0  5.0 -0.500654  0.616735        False        L1_lineage             L1_lineage
+     C20   CTRP   pan              SELUMETINIB   driver_depleted   driver_depleted 799  68.0  19.0  3.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C20  PRISM   pan               TRAMETINIB   driver_depleted   driver_depleted 715  62.0  20.0  4.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C22  GDSC1   pan               PACLITAXEL   driver_depleted   driver_depleted 394 267.0  12.0  8.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C22  GDSC2   pan               PACLITAXEL   driver_depleted                ok 957 663.0  30.0 20.0 -0.937230  0.348886        False        L0_not_sig             L0_not_sig
+     C22   CTRP   pan               PACLITAXEL   driver_depleted                ok 803 564.0  32.0 23.0  0.282225  0.777847        False        L0_not_sig             L0_not_sig
+     C22  PRISM   pan               PACLITAXEL   driver_depleted                ok 708 504.0  29.0 19.0  0.316520  0.751706        False        L0_not_sig             L0_not_sig
+     C23  GDSC1   pan               PACLITAXEL   driver_depleted   driver_depleted 394 267.0   1.0  0.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C23  GDSC2   pan               PACLITAXEL   driver_depleted   driver_depleted 957 663.0   2.0  0.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C23   CTRP   pan               PACLITAXEL   driver_depleted   driver_depleted 803 564.0   1.0  0.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C23  PRISM   pan               PACLITAXEL   driver_depleted   driver_depleted 708 504.0   1.0  0.0       NaN       NaN        False        L0_not_sig             L0_not_sig
+     C29  GDSC1   pan             PANOBINOSTAT   driver_depleted   driver_depleted 676   NaN   2.0  NaN       NaN       NaN        False        L0_not_sig      untestable_sparse
+     C29  GDSC2   pan               VORINOSTAT   driver_depleted   driver_depleted 716   NaN   2.0  NaN       NaN       NaN        False        L0_not_sig      untestable_sparse
+     C29   CTRP   pan               VORINOSTAT   driver_depleted   driver_depleted 784   NaN   2.0  NaN       NaN       NaN        False        L0_not_sig      untestable_sparse
+     C29  PRISM   pan               BELINOSTAT   driver_depleted   driver_depleted 716   NaN   1.0  NaN       NaN       NaN        False        L0_not_sig      untestable_sparse
+     C31  GDSC1   pan               NAVITOCLAX   driver_depleted   driver_depleted 927  21.0  16.0  1.0       NaN       NaN        False        L0_not_sig      untestable_sparse
+     C31  GDSC2   pan               NAVITOCLAX   driver_depleted   driver_depleted 966  21.0  17.0  1.0       NaN       NaN        False        L0_not_sig      untestable_sparse
+     C31   CTRP   pan               NAVITOCLAX   driver_depleted   driver_depleted 810  25.0  16.0  1.0       NaN       NaN        False        L0_not_sig      untestable_sparse
+     C31  PRISM   pan               NAVITOCLAX   driver_depleted   driver_depleted 710  25.0  14.0  1.0       NaN       NaN        False        L0_not_sig      untestable_sparse
+     C32  GDSC1   pan               NAVITOCLAX                ok                ok 690  33.0   NaN  NaN -0.212258  0.831972        False        L0_not_sig             L0_not_sig
+     C32  GDSC2   pan               NAVITOCLAX                ok                ok 722  34.0   NaN  NaN -0.283886  0.776583        False        L0_not_sig             L0_not_sig
+     C32   CTRP   pan               NAVITOCLAX                ok                ok 799  40.0   NaN  NaN  1.701410  0.089273        False        L0_not_sig             L0_not_sig
+     C32  PRISM   pan               NAVITOCLAX                ok                ok 710  38.0   NaN  NaN  0.469532  0.638841        False        L0_not_sig             L0_not_sig
+
+--- SENSITIVITY C: C45 (MITF/AXL) EXACT PLX-4720 VS PRIOR PROXY (PLX-4032 / VEMURAFENIB) ---
+cohort        drug drug_match_type scope   n         L0_p  L4_t_hc4  L4_p_hc4  survived_L4  rule_t_hc4  rule_p_hc4  r2_rule  r2_best_single  r2_additive
+ GDSC1    PLX-4720           exact   pan 698 1.159117e-08  2.762837  0.005889         True   -1.374523    0.169740 0.005918        0.030739     0.039625
+ GDSC1    PLX-4720           exact  Skin  38 1.553539e-01  0.462409  0.647635        False   -2.027562    0.051001 0.124858        0.236318     0.250551
+ GDSC2    PLX-4720           exact   pan 719 5.816489e-02  0.688467  0.491393        False   -0.471168    0.637670 0.000421        0.022317     0.029271
+ GDSC2    PLX-4720           exact  Skin  38 9.215732e-01  0.413508  0.682625        False   -1.406761    0.169137 0.059859        0.136861     0.195267
+  CTRP    PLX-4720           exact   pan 799 4.281225e-02  1.002487  0.316427        False    1.823557    0.068608 0.004661        0.006993     0.010400
+  CTRP    PLX-4720           exact  Skin  46 7.087699e-01  0.022705  0.982022        False    0.153570    0.878741 0.000548        0.145634     0.184859
+  CTRP    PLX-4032     class_proxy   pan 790 1.879433e-01 -0.370480  0.711129        False    1.455870    0.145843 0.002928        0.004163     0.006715
+  CTRP    PLX-4032     class_proxy  Skin  44 6.594522e-01 -0.322327  0.749369        False   -0.071169    0.943647 0.000158        0.072019     0.107949
+ PRISM    PLX 4720           exact   pan 471 2.139184e-04  1.147755  0.251698        False    1.258207    0.208980 0.004530        0.007404     0.014726
+ PRISM    PLX 4720           exact  Skin  38 8.810571e-01 -0.405434  0.688475        False    0.304317    0.762856 0.004673        0.142518     0.230888
+ PRISM VEMURAFENIB     class_proxy   pan 670 6.739581e-02  0.202517  0.839578        False    0.108489    0.913642 0.000029        0.007052     0.012411
+ PRISM VEMURAFENIB     class_proxy  Skin  44 9.580351e-01  1.306808  0.200890        False   -0.262512    0.794383 0.002807        0.027133     0.126106

@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install interaudit
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]" tabulate
+      - name: Run unit tests (13/13)
+        run: pytest -q tests/test_interaudit.py
+      - name: Run quickstart demo & all 4 CLI smoke checks
+        run: |
+          python examples/quickstart.py
+          interaudit --help
+          interaudit audit \
+            --input examples/toy_ablation_demo.csv \
+            --y AUC_true_inter \
+            --a BRAF_all_nonsyn --a-binary --a-driver BRAF_driver \
+            --b EGFR_expr \
+            --lineage lineage --tmb TMB --msi MSI --sex sex \
+            --sign 1 --perms 199 --seed 42
+          interaudit scan --input examples/toy_ablation_demo.csv --y AUC_true_inter --features BRAF_driver,EGFR_expr,MAP3K8_expr,TMB --lineage lineage --seed 42
+          interaudit kernel --input examples/toy_ablation_demo.csv --y AUC_true_inter --features BRAF_driver,EGFR_expr,MAP3K8_expr,TMB --lineage lineage --n-pcs 2 --perms 199 --seed 42
+          interaudit power-atlas --out-prefix /tmp/ci_power_atlas
+      - name: Verify bundled table regeneration
+        run: python scripts/n36_make_tables.py

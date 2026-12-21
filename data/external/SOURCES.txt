@@ -1,0 +1,7 @@
+2026-12-18T09:31:03+09:00 https://data.broadinstitute.org/ccle/Cell_lines_annotations_20181226.txt 4135a80259211b6cbb2a405be8d3fc87  CCLE_Cell_lines_annotations_20181226.txt
+2026-12-18T09:39:49+09:00 Ensembl BioMart (useast) hsapiens_gene_ensembl protein_coding paralogs query /tmp/bm.xml 776c5fdfd46b47114ac83824b08ba665  ensembl_paralogs_hsapiens.tsv
+2026-12-18T10:59:21+09:00 https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC1_fitted_dose_response_27Oct23.xlsx d3db01db37e4bd461641a7bc9231012b  GDSC1_fitted_dose_response_27Oct23.xlsx
+2026-12-18T10:59:23+09:00 https://cog.sanger.ac.uk/cmp/download/model_list_20241212.csv cd352ba29bfd39a5d030e9810b2b160f  model_list_20241212.csv
+2026-12-18T11:00:00+09:00 https://cog.sanger.ac.uk/cmp/download/mutations_all_20241212.zip 76b112e5f7a0793e3b8a8bef15f88dc8  mutations_all_20241212.zip
+2026-12-18T11:00:30+09:00 https://d1hp0ufb0xxisr.cloudfront.net/CTD2/Broad/CTRPv2.0_2015_ctd2_ExpandedDataset.zip e764f6074a624d515d1b9d75e8b306e7  CTRPv2.0_2015_ctd2_ExpandedDataset.zip
+2026-12-17T16:26:33+09:00 https://depmap.org/portal/data_page/?tab=allData (DepMap Public 24Q4 OmicsSignatures.csv) 14bdb13656a584dab52e2959a1e11c5a  OmicsSignatures_24Q4.csv

@@ -1,0 +1,26 @@
+Audit Stratum,Total,Testable (Data-Type Gate),Driver-Depl. / Sparse,Naive L0 Audit Attrition,Tier-Matched L0 Audit Attrition,Survived HC4,BH q<=0.05 (Locked),Survived Drop-3
+All Pan-Cancer Primary AUC,200,115,55 / 30,62 -> 39 (62.9%),53 -> 30 (56.6%),24/115 (20.9%),12/115,23/24
+  Same-Denominator Testable (status == 'ok'),115,115,0 / 0,47 -> 24 (51.1%),47 -> 24 (51.1%),24/115 (20.9%),12/115,23/24
+  Estimand 1: Mutation x Lineage (mut_x_lineage),14,10,3 / 1,9 -> 1 (11.1%),9 -> 1 (11.1%),8/10 (80.0%),7/10,7/8
+  Estimand 2: Molecular Feature-Pair (AND/product),140,83,34 / 23,38 -> 27 (71.1%),35 -> 24 (68.6%),12/83 (14.5%),2/83,12/12
+  Estimand 3: Predictive Rule Residual A*B (see Table 3B),46,22,18 / 6,15 -> 11 (73.3%),9 -> 5 (55.6%),4/22 (18.2%),3/22,4/4
+  Catalog Scope: Pan-Cancer Claims (39 claims),150,75,54 / 21,30 -> 22 (73.3%),23 -> 15 (65.2%),9/75 (12.0%),7/75,8/9
+"  Catalog Scope: Lineage-Restricted (13 claims, Eval. Pan)",50,40,1 / 9,32 -> 17 (53.1%),30 -> 15 (50.0%),15/40 (37.5%),5/40,15/15
+  Interaction Claims Pooled (mut x lin + AND/product),154,93,37 / 24,47 -> 28 (59.6%),44 -> 25 (56.8%),20/93 (21.5%),9/93,19/20
+  Exact / Synonym Drug Match,171,94,50 / 27,59 -> 38 (64.4%),50 -> 29 (58.0%),21/94 (22.3%),12/94,20/21
+  Class-Proxy Drug Match,29,21,5 / 3,3 -> 1 (33.3%),3 -> 1 (33.3%),3/21 (14.3%),0/21,3/3
+  Discovery-Screen Family,35,15,14 / 6,10 -> 5 (50.0%),7 -> 2 (28.6%),5/15 (33.3%),2/15,4/5
+  External Screen,165,100,41 / 24,52 -> 34 (65.4%),46 -> 28 (60.9%),19/100 (19.0%),10/100,19/19
+Catalog-Defined Lineage-Scope Matched (post-n>=25 pre-filter; 4 excluded rows have n<=20 & min_cell<=1),196,101,54 / 41,43 -> 27 (62.8%),35 -> 19 (54.3%),17/101 (16.8%),9/101,16/17
+  Catalog-Defined Scope Matched (Jointly L0- & Driver-Eligible),100,100,0 / 0,28 -> 12 (42.9%),29 -> 13 (44.8%),17/100 (17.0%),9/100,16/17
+  Descriptive Cross-Tab: Scope-Matched + External + Exact/Syn (All),134,66,35 / 33,31 -> 21 (67.7%),26 -> 16 (61.5%),10/66 (15.2%),6/66,10/10
+    Cross-Tab — Mutation x Lineage (mut_x_lineage),10,7,2 / 1,6 -> 1 (16.7%),6 -> 1 (16.7%),5/7 (71.4%),5/7,5/5
+    Cross-Tab — Molecular Feature-Pair (AND/product),92,41,22 / 29,18 -> 14 (77.8%),17 -> 13 (76.5%),4/41 (9.8%),0/41 (q_lin=0.1248; q_inter=0.0951),4/4
+    Cross-Tab — Predictive Rule Residual A*B,32,18,11 / 3,7 -> 6 (85.7%),3 -> 2 (66.7%),1/18 (5.6%),1/18,1/1
+Lineage-Restricted Primary AUC (All),58,30,0 / 28,13 -> 5 (38.5%),12 -> 4 (33.3%),8/30 (26.7%),2/30,8/8
+  Catalog-Defined Restricted Scope Only,46,26,0 / 20,13 -> 5 (38.5%),12 -> 4 (33.3%),8/26 (30.8%),2/26,8/8
+  Additional Skin-Only Sub-Analyses (Skin|Bowel),12,4,0 / 8,0,0,0/4 (0.0%),0/4,0/0
+Secondary GDSC1/2 ln(IC50) Pan-Cancer,99,56,30 / 13,27 -> 18 (66.7%),25 -> 15 (60.0%),11/56 (19.6%),7/56,10/11
+"Sensitivity: Pure-Union Driver (Pan AUC, no cmp_drv_total==0 block)",200,124,47 / 29,— (+9 newly testable; 0 new HC4),—,24/124 (19.4%),—,23/24
+"Sensitivity: Both-Tiers-Pass Gate (Scope-Matched, excl. C43 CTRP Skin)",196,100,54 / 42,43 -> 27 (62.8%),35 -> 19 (54.3%),17/100 (17.0%),9/100,16/17
+"Sensitivity: Excl. C39 (PX-866 Absent Exception, Pan AUC)",196,111,55 / 30,62 -> 39 (62.9%),53 -> 30 (56.6%),23/111 (20.7%),12/111,22/23

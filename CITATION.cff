@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use interaudit or the four-screen audit catalog, please cite this version of the software."
+type: software
+title: "interaudit: Diagnostic Stress-Testing and Four-Screen Audit of Combinatorial Pharmacogenomic Interactions"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/juwonk-yonsei/interaudit"
+authors:
+  - family-names: "Kang"
+    given-names: "Juwon"
+    orcid: "https://orcid.org/0009-0009-2186-0038"
+    affiliation: "College of Pharmacy, Yonsei Institute of Pharmaceutical Sciences, Yonsei University, Incheon 21983, Republic of Korea"
+  - family-names: "Choi"
+    given-names: "Junjeong"
+    orcid: "https://orcid.org/0000-0003-1339-593X"
+    affiliation: "College of Pharmacy, Yonsei Institute of Pharmaceutical Sciences, Yonsei University, Incheon 21983, Republic of Korea"
+keywords:
+  - pharmacogenomics
+  - epistasis
+  - interaction testing
+  - Freedman-Lane permutation
+  - heteroscedasticity
+  - cancer cell lines
+  - GDSC
+  - DepMap

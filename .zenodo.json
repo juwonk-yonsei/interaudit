@@ -1,0 +1,33 @@
+{
+  "title": "interaudit: Diagnostic Stress-Testing and Four-Screen Audit of Combinatorial Pharmacogenomic Interactions",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>interaudit is a Python package for stress-testing statistical interactions in cancer pharmacogenomics. This software accompanies an audit of 52 of 54 cataloged claims across GDSC1, GDSC2, CTRPv2 and PRISM 25Q2.</p><p>The archive contains the analysis code, protocols, tests, an example, the full claim catalog and derived results. The tables and figures can be regenerated from these results without the original matrices. Rerunning the analyses requires additional inputs: third-party matrices and the n07 and n32 matrix bundles are not distributed here. See the README and Supplementary Methods S4 for the reproduction steps.</p>",
+  "creators": [
+    {
+      "name": "Kang, Juwon",
+      "affiliation": "College of Pharmacy, Yonsei Institute of Pharmaceutical Sciences, Yonsei University, Incheon 21983, Republic of Korea",
+      "orcid": "0009-0009-2186-0038"
+    },
+    {
+      "name": "Choi, Junjeong",
+      "affiliation": "College of Pharmacy, Yonsei Institute of Pharmaceutical Sciences, Yonsei University, Incheon 21983, Republic of Korea",
+      "orcid": "0000-0003-1339-593X"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "pharmacogenomics",
+    "epistasis",
+    "interaction testing",
+    "heteroscedasticity",
+    "HC4",
+    "wild bootstrap",
+    "cancer cell lines",
+    "GDSC",
+    "DepMap",
+    "CTRPv2",
+    "PRISM"
+  ]
+}

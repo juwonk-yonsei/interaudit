@@ -1,0 +1,13 @@
+K,method,n_reps,mean_recall,all_K_exact_rate,mean_fp_pairs,realized_fdr
+1,naive_ols_BH10,50,1.0,1.0,110.48,0.9869
+1,ols_hc3_BH10,50,0.98,0.98,57.7,0.9537
+1,interaudit_znbr_HC4_BH10,50,0.98,0.98,8.4,0.6817
+1,interaudit_cond_heuristic,50,0.84,0.84,0.3,0.21
+2,naive_ols_BH10,50,1.0,1.0,128.14,0.9782
+2,ols_hc3_BH10,50,0.95,0.9,65.22,0.9149
+2,interaudit_znbr_HC4_BH10,50,0.92,0.84,15.64,0.6588
+2,interaudit_cond_heuristic,50,0.79,0.64,0.44,0.1967
+3,naive_ols_BH10,50,0.9867,0.96,154.42,0.9768
+3,ols_hc3_BH10,50,0.9067,0.76,84.0,0.9272
+3,interaudit_znbr_HC4_BH10,50,0.7867,0.48,21.8,0.8069
+3,interaudit_cond_heuristic,50,0.6333,0.28,0.78,0.2583

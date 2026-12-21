@@ -1,0 +1,19 @@
+=== WO-N05 POWER ATLAS & REAL DRIVER-PAIR FEASIBILITY SUMMARY ===
+
+1. Continuous Interaction Minimum Detectable |r| (80% power):
+m_label                Candidate (M=1)  DriverPairs (M=1e4)  Focused (M=50)  GenomeWide_5000x5000 (M=1.25e7)  Pathway (M=1e3)  TargetedOmics (M=1e6)
+n_label                                                                                                                                             
+CTRPv2 (n=820)                  0.0990               0.1895          0.1455                           0.2344           0.1720                 0.2198
+Future_2k (n=2000)              0.0629               0.1211          0.0927                           0.1503           0.1098                 0.1407
+Future_5k (n=5000)              0.0397               0.0765          0.0585                           0.0951           0.0693                 0.0890
+GDSC1/2 (n=950)                 0.0918               0.1760          0.1350                           0.2179           0.1597                 0.2042
+LineageSubset (n=150)           0.2448               0.4505          0.3534                           0.5427           0.4126                 0.5134
+PRISM_25Q2 (n=466)              0.1325               0.2521          0.1942                           0.3105           0.2291                 0.2916
+PRISM_max (n=700)               0.1074               0.2052          0.1577                           0.2537           0.1863                 0.2379
+SmallPanel (n=100)              0.3114               0.5571          0.4437                           0.6594           0.5134                 0.6276
+
+2. Real Empirical Driver-Pair Co-Mutation Feasibility (300 pairs among top 25 drivers, Protocol v2):
+  GDSC1      (n= 969): median n11= 7.0 | computable(min>=2): 277/300 | 4-cell>=5: 195/300 (65.0%) | n11>=5: 196/300 | n11>=12:  92/300 (30.7%) | n11>=15:  65/300 | n11>=20:  41/300 | pairs>=80% pwr at 1.0 SD (nom/Bonf300): 87/0 of 277 computable | pairs>=80% pwr at 0.5 SD (nom): 0/277 computable (0/300 all; median/max a priori pwr among 4-cell>=5: 0.267/0.635)
+  GDSC2      (n= 968): median n11= 7.0 | computable(min>=2): 277/300 | 4-cell>=5: 195/300 (65.0%) | n11>=5: 196/300 | n11>=12:  89/300 (29.7%) | n11>=15:  65/300 | n11>=20:  41/300 | pairs>=80% pwr at 1.0 SD (nom/Bonf300): 85/0 of 277 computable | pairs>=80% pwr at 0.5 SD (nom): 0/277 computable (0/300 all; median/max a priori pwr among 4-cell>=5: 0.269/0.636)
+  CTRPv2     (n= 857): median n11= 7.0 | computable(min>=2): 271/300 | 4-cell>=5: 194/300 (64.7%) | n11>=5: 196/300 | n11>=12:  96/300 (32.0%) | n11>=15:  69/300 | n11>=20:  44/300 | pairs>=80% pwr at 1.0 SD (nom/Bonf300): 78/1 of 271 computable | pairs>=80% pwr at 0.5 SD (nom): 0/271 computable (0/300 all; median/max a priori pwr among 4-cell>=5: 0.261/0.654)
+  PRISM_25Q2 (n= 721): median n11= 6.0 | computable(min>=2): 259/300 | 4-cell>=5: 177/300 (59.0%) | n11>=5: 179/300 | n11>=12:  89/300 (29.7%) | n11>=15:  59/300 | n11>=20:  33/300 | pairs>=80% pwr at 1.0 SD (nom/Bonf300): 63/0 of 259 computable | pairs>=80% pwr at 0.5 SD (nom): 0/259 computable (0/300 all; median/max a priori pwr among 4-cell>=5: 0.241/0.588)

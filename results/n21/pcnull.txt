@@ -1,0 +1,37 @@
+WO-N03 A+C pilot: D3 statistics with PC-quadratic + rcs(OOF) null (exploratory).
+share p <= 0.01 / 0.05 / 0.10; inflation = calib share(p <= 0.05) / 0.05; excess = real - nc share at 0.05
+  kern (n16, C only, B 9,999):
+    calib      n= 576 0.082 / 0.208 / 0.290  KS 4.7e-29
+    main_nc    n= 500 0.048 / 0.146 / 0.244  KS 3e-19
+    main_real  n= 500 0.098 / 0.222 / 0.344  KS 6.1e-58
+    inflation x4.17; real - nc at 0.05 +0.076; real vs calib KS 0.00042; BH(0.1) on real p x inflation 7
+  kern + rcs(en) + pcq(0):
+    calib      n= 576 0.082 / 0.198 / 0.290  KS 1.4e-26
+    main_nc    n= 500 0.044 / 0.138 / 0.232  KS 6.7e-19
+    main_real  n= 500 0.086 / 0.212 / 0.328  KS 1e-52
+    inflation x3.96; real - nc at 0.05 +0.074; real vs calib KS 8.8e-05; BH(0.1) on real p x inflation 0
+  kern + rcs(en) + pcq(5):
+    calib      n= 576 0.080 / 0.181 / 0.283  KS 9.5e-37
+    main_nc    n= 500 0.020 / 0.092 / 0.164  KS 5.1e-06
+    main_real  n= 500 0.066 / 0.206 / 0.286  KS 1.1e-36
+    inflation x3.61; real - nc at 0.05 +0.114; real vs calib KS 0.51; BH(0.1) on real p x inflation 0
+  kern + rcs(en) + pcq(10):
+    calib      n= 576 0.068 / 0.203 / 0.306  KS 1.8e-47
+    main_nc    n= 500 0.038 / 0.110 / 0.190  KS 4.2e-13
+    main_real  n= 500 0.068 / 0.236 / 0.334  KS 6.2e-55
+    inflation x4.06; real - nc at 0.05 +0.126; real vs calib KS 0.37; BH(0.1) on real p x inflation 0
+  kern + rcs(en) + pcq(20):
+    calib      n= 576 0.111 / 0.335 / 0.491  KS 1.1e-138
+    main_nc    n= 500 0.064 / 0.228 / 0.356  KS 1.8e-66
+    main_real  n= 500 0.082 / 0.286 / 0.458  KS 8.3e-127
+    inflation x6.70; real - nc at 0.05 +0.058; real vs calib KS 0.24; BH(0.1) on real p x inflation 0
+  t1sq (n16, C only):
+    calib      n= 468 0.013 / 0.077 / 0.147  KS 4.3e-05
+    main_nc    n= 420 0.012 / 0.093 / 0.157  KS 0.00043
+    main_real  n= 420 0.040 / 0.138 / 0.245  KS 5.3e-23
+    inflation x1.54; real - nc at 0.05 +0.045; real vs calib KS 5.2e-05; BH(0.1) on real p x inflation 5
+  t1sq + rcs(en) + pcq(10):
+    calib      n= 468 0.009 / 0.066 / 0.135  KS 0.001
+    main_nc    n= 420 0.007 / 0.081 / 0.157  KS 0.00062
+    main_real  n= 420 0.043 / 0.126 / 0.210  KS 1e-13
+    inflation x1.32; real - nc at 0.05 +0.045; real vs calib KS 0.0077; BH(0.1) on real p x inflation 0

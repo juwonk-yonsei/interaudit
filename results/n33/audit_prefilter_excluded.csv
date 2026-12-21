@@ -1,0 +1,5 @@
+claim_id,lineage_scope,cohort,drug,logic_type,pair_type,n_complete_case,raw_cells_00_01_10_11,drv_cells_00_01_10_11,p2_raw_gate_pass,p2_drv_gate_pass,drv_binary_or_1_0,exclusion_reason
+C08,Head and Neck,GDSC1,AFATINIB,OR,binary_x_binary,19,"14,3,2,0","13,4,2,0",False,False,6/13,n_complete_case < 25 pre-filter (also fails P2 4-cell >= 5 gate)
+C08,Head and Neck,GDSC2,AFATINIB,OR,binary_x_binary,20,"14,4,2,0","13,5,2,0",False,False,7/13,n_complete_case < 25 pre-filter (also fails P2 4-cell >= 5 gate)
+C09,Breast,GDSC1,LAPATINIB,AND,binary_x_binary,8,"2,0,5,1","2,0,5,1",False,False,,n_complete_case < 25 pre-filter (also fails P2 4-cell >= 5 gate)
+C41,Breast,GDSC1,LAPATINIB,AND,binary_x_binary,8,"5,1,1,1","5,1,1,1",False,False,,n_complete_case < 25 pre-filter (also fails P2 4-cell >= 5 gate)

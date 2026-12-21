@@ -1,0 +1,19 @@
+Claim,Scope,Logic,Rule Endpoint,Evals,"Direct Rule Assoc. (HC4, p<=0.05, t<0)",BH 5% (Pan Family Only; Restricted Nominal),Ext. Exact/Syn,Ext. Exact/Syn (Catalog Scope),In-Sample Partial R^2 (Rule vs Best Single Input & Additive),Residual A*B (L4 HC4)
+C01,pan,OR,binary_or,4,4/4 (min p=1.64e-21),4/4,2/2,2/2,0.106-0.145 (best single input 0.082-0.097; add 0.106-0.150),0/0 (mutually exclusive / sparse)
+C05,pan,OR,binary_or,4,2/4 (min p=4.85e-03),2/4,1/3,1/3,0.002-0.028 (best single input 0.011-0.033; add 0.013-0.035),0/0 (mutually exclusive / sparse)
+C06,pan,OR,binary_or,4,2/4 (min p=2.81e-02),0/4,2/3,2/3,0.001-0.006 (best single input 0.001-0.005; add 0.001-0.006),0/4
+C07,pan,OR,binary_or,4,4/4 (min p=9.47e-12),4/4,3/3,3/3,0.054-0.076 (best single input 0.033-0.050; add 0.055-0.077),0/0 (mutually exclusive / sparse)
+C08,Head and Neck,OR,binary_or,2,0/2 (min p=3.41e-01),— (nominal),0/2,0/2,0.000-0.037 (best single input 0.000-0.040; add 0.000-0.040),0/0 (mutually exclusive / sparse)
+C08,pan,OR,binary_or,4,2/4 (min p=1.02e-02),2/4,1/3,0/0,0.011-0.041 (best single input 0.023-0.068; add 0.023-0.072),0/0 (mutually exclusive / sparse)
+C27,pan,OR,not_evaluated,4,Not evaluated (unthresholded continuous/mixed OR),—,—,—,—,0/4
+C29,pan,OR,not_evaluated,4,Not evaluated (unthresholded continuous/mixed OR),—,—,—,—,0/0 (mutually exclusive / sparse)
+C30,pan,OR,not_evaluated,4,Not evaluated (unthresholded continuous/mixed OR),—,—,—,—,0/4
+C31,pan,OR,binary_or,4,0/4 (min p=3.42e-01),0/4,0/3,0/3,0.000-0.001 (best single input 0.001-0.003; add 0.001-0.005),0/0 (mutually exclusive / sparse)
+C45,Skin,ratio,log_ratio,4,0/4 (min p=5.10e-02),— (nominal),0/4,0/4,0.001-0.125 (best single input 0.137-0.236; add 0.185-0.251),0/4
+C45,pan,ratio,log_ratio,4,0/4 (min p=6.86e-02),0/4,0/4,0/0,0.000-0.006 (best single input 0.007-0.031; add 0.010-0.040),1/4
+C46a,Lymphoid|Myeloid,ratio,log_ratio,3,3/3 (min p=4.28e-09),— (nominal),3/3,3/3,0.192-0.381 (best single input 0.199-0.307; add 0.279-0.500),1/3
+C46a,pan,ratio,log_ratio,3,3/3 (min p=6.54e-18),3/3,3/3,0/0,0.031-0.232 (best single input 0.078-0.265; add 0.087-0.301),2/3
+C46b,Lymphoid|Myeloid,ratio,log_ratio,3,3/3 (min p=6.09e-07),— (nominal),3/3,3/3,0.192-0.249 (best single input 0.199-0.255; add 0.220-0.292),0/3
+C46b,pan,ratio,log_ratio,3,3/3 (min p=1.19e-12),3/3,3/3,0/0,0.034-0.174 (best single input 0.078-0.265; add 0.085-0.272),1/3
+TOTAL: Pan Binary OR,pan (catalog-scope col=matched),OR,binary_or,24,14/24,12/24,9/17,8/16,Descriptive in-sample only,0/4
+TOTAL: Pan Log-Ratio,pan (catalog-scope col=matched),ratio,log_ratio,10,6/10,6/10,6/10,6/10,Descriptive in-sample only,4/10
